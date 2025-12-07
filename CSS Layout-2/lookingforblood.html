@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blood donation Layout</title>
+    <link rel="stylesheet" href="LayoutStyle.css">
+    <link rel="stylesheet" href="cdnjs.cloudflare.com" integrity="sha512-DTOQO9RWCH3ppGqcWaEA1BIZOC6xxalwEsw9c2QQeAIftl+Vegovlnee1c9QX4TctnWMn13TZye+giMm8e2LwA==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="cdnjs.cloudflare.com">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">  
+    <style>
+    .section1{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 0;
+    background-image:url('blood bg3.jpg');
+    background-repeat: no-repeat;
+    width: 95%;
+    background-size: cover;
+    height: 500px;
+    background-position: center -50px;
+}
+.content-section{
+    width: 3%;
+    padding-left: 50px;
+    line-height: 1.5;
+    color: black;
+    padding-top: 100px; 
+    padding-bottom: 100px;
+    font-size:large;
+    cursor: pointer;
+}
+.eligibility-Button{
+    background-color:#BE1010;
+    color: white;
+    font-size: 20px;
+    width:300px;
+    height:100px;
+    text-decoration: none;
+    white-space: nowrap; 
+    padding: 20px;
+    
+}
+
+
+.donate-button{
+    background-color:#BE1010;
+    color:white;
+    padding: 20px 20px;
+    border: none;
+    text-decoration: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 1em;
+    width: 200px;
+    font-weight: bold;
+}
+.section2{
+    background-color: rgb(248, 221, 221);
+    width: 95%;
+    margin-top:0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+     flex-direction: column;
+     height:800px;
+}
+.donate-container{
+    display:flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    width:95%;
+    height:600px;
+    margin-top: 40px;
+}
+.donate-image{
+    width:45%;
+    margin-right: 1%;
+    margin-left: 0;
+    height:100%;
+    object-fit: contain;
+
+}
+.donate-image img{
+width:100%;
+height:550px;
+display:block;
+}
+.donate-content{
+  width: 48%;
+  display: grid;
+  grid-template-columns: repeat(2,1fr);
+  gap: 30px; 
+}
+.donate-card{ 
+  background-color: white;
+  width:220px;
+  padding: 10px;
+  color:black;
+  height: 220px;
+}
+.donate-card h2{
+    text-align: center;
+}
+.two-content{
+    display: flex;
+    width: 95%;
+    flex-wrap: nowrap;
+    height: 500px;
+}
+.first-image{
+    width: 50%;
+    height:400px;
+}
+.first-image img{
+    height: 500px;
+    width: 100%;
+}
+.second-content{
+    background-color: #BE1010;
+    width: 40%;
+    padding-left: 80px;
+    padding-right: 80px;
+    padding-top: 30px;
+    line-height: 1.9;
+}
+.second-content p{
+    font-weight: bold;
+}
+.section3{
+    color:black;
+    text-align: center;
+    width: 88.5%;
+    padding: 50px;
+    font-size: x-large;
+    line-height: 1;
+    height: 400px;
+    background-color: rgb(248, 221, 221);
+}
+    </style>
+</head>
+<body>
+    <header class="home-header">
+    <div class="image-icon">
+    <img src="logo_bld-removebg-preview.png" width="120px" height="80px" alt="logo"></div>
+        <nav class="navbar">
+            <a href="home.html">Home</a>
+            <a href="aboutus.html">About Us</a>
+            <a href="lookingforblood.html">Looking for blood</a>
+            <a href="organdonation.html">organ donation</a>
+            <a href="contactus.html">Contact us</a>
+        </nav>
+<div class="search-container">
+            <input type="search" placeholder="Search... " class="search-input"> 
+        </div>
+        <div class="user-icon">
+        <a href="login.html" target="_blank">
+         <i class="fa-solid fa-user" style="color: rgb(255, 255, 255);" id="userIcon"></i></a>
+        </div>    
+    </header>
+    <div class="section1">
+<div class="content-section">
+    <h1 style="color: #BE1010;">ALL <br> ABOUT <br> BLOOD</h1>
+<a href="pop-up.html"class="eligibility-Button">Am I Eligible?</a>
+</div>
+</div>
+<div class="section2">
+<h2 style="color: #BE1010;text-align: center;">The need for blood is constant, and because there's no substitute for blood, New<br>zealand relies 
+    on the generosity of everyday heroes like you to make sure<br> there's enough availabe for those who need it.  </h2>
+<div class="donate-container">
+<div class="donate-image">
+<img src="240_F_282277676_2niQsgyrtiRBzfysFtp8JolVTtLUDS06.jpg" width="500px;">
+</div>
+<div class="donate-content">
+<div class="donate-card">
+<h2>Red blood cells</h2>
+<p>red blood cells carry oxygen through the body.</p>
+<p>red blood cells must be transfused within 35 days.</p>
+</div>
+<div class="donate-card">
+<h2>white blood cells</h2>
+<p>white blood cells help defend the body from disease and foreign matter.</p>
+<p>white blood cells last 24 hours.</p>
+</div>
+<div class="donate-card">
+<h2>platelets</h2>
+<p>platelets have unique blood clotting properties.</p>
+<p>platelets must be transfused within 7 days.</p>
+</div>
+<div class="donate-card">
+<h2>plasma</h2>
+<p>plasma makes up over half the volume of blood and is packed full 
+    of proteins and antibodies.</p>
+<p>plasma can be frozen for up to 2 years or made into 11 lifesaving products.</p> 
+</div>
+</div>
+</div>
+</div>
+<div class="two-content">
+<div class="first-image">
+<img src="Giver-Receiver-Chart__ScaleMaxWidthWzcwMF0.png">
+</div>
+<div class="second-content">
+<h1>why your blood group is important</h1>
+<p>did you know we have two main blood group systems which help decide
+    who gets your blood? the ABO system and the rh(D) type.
+</p>
+<p>the combination of these two systems give us the eight <commonly->known blood types: A+, A-, B+, B-, AB+, AB-.</commonly-></p>
+<p>knowing the right blood type to give a patient can prevent complications 
+    following a blood transfusion for doctors and surgeons.
+</p>
+<p>do you know what blood type you are? check out the <givers>
+chart to see who you're compatible with.</p>
+</div>
+</div>
+<div class="section3">
+<p><b>what's my type?</b></p>
+<p>your blood type is inherited from your biological parents, 
+    similar to how your hair and eye colour are determined. it all comes down to genetics! </p>
+<p><b>ABO blood group system.</b></p>
+<p>A and B genes, within the ABO system, are co-dominant, 
+    meaning that they will be expressed wherever the gene is present.
+    However, the O gene will only be expressed in the absence of an A or B gene.
+</p>
+<p><b>Rh(D) blood group system</b></p>
+<p>the Rh(D) gene is also dominant and will be expressed if inherited from either parent.
+    if you do not carry the Rh(D) gene you will be Rh(D) negative.
+</p>
+</div>
+
+
+ <footer class="site-footer">
+    <div class="footer-container">
+        <div class="footer-section">
+            <h3>Quick Links</h3>
+            <ul>
+                <li><a href="home.html">Home</a></li><br>
+                <li><a href="About.html">About</a></li><br>
+                <li><a href="services.html">Looking for blood</a></li><br>
+                <li><a href="gallery.html">Blood availablility</a></li><br>
+                <li><a href="gallery.html">Blood bank directory</a></li><br>
+            </ul>
+        </div>
+        <div class="footer-section">
+            <h3>Services</h3>
+            <ul>
+                <li><a href="#service1">Want to donate blood</a></li><br>
+                <li><a href="#service2">Blood donation camps</a></li><br>
+                <li><a href="#service3">donor login</a></li><br>
+                <li><a href="#service4">about blood donation</a></li><br>
+                <li><a href="#">Register VBD Camp</a></li>
+            </ul>
+        </div>
+        <div class="footer-section">
+            <h3>Other Links</h3>
+            <ul>
+                <li><a href="#terms">Blood bank login</a></li><br>
+                <li><a href="#privacy">add your blood bank</a></li><br>
+                
+            </ul>
+        </div>
+        <div class="footer-section contact">
+            <h3>Contact info</h3>
+            <p> <i class="fa fa-map-marker"></i>  8-2-686/DR/9, Banjara Hills, Hyderabad,Telangana 500034</p>
+             <p><a href="tel:+15551234567"> 
+                  +1 (555) 123-4567</a></p>
+            <p><a href="mailto:info@example.com"><i class="fas fa-envelope"></i>bookingorgans@gmail.com</a></p>
+           </div>
+           <p>__________________________________________________________________________________________________________________________________________________________________</p>
+      <div class="footer-lastsection">
+        <div class="footer-left"><p>&copy 2008 - 2025 Organs Booking Service. All Rights Reserved</p> </div>
+        <div class="footer-right"><i class="fab fa-instagram-square" style="color: white;font-size: xx-large;"></i></a>
+        <a href="twitter.com" style="color: white;" target="_blank" aria-label="Twitter"><i class="fab fa-twitter" style="font-size: 28px;"></i></a>
+        <a href="instagram.com" style="color:white;font-size: xx-large;" target="_blank" aria-label="Instagram"><i class="fa-brands fa-x-twitter"></i></a>
+    <a href="facebook.com" style="color: white;font-size: xx-large;"  target="_blank" aria-label="Facebook"><i class="fab fa-facebook-square"></i></a></div>
+    </div>
+    </div>
+</footer>
+       
+    
+</body>
+</html>
